@@ -6,7 +6,7 @@ subtitle: #<a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: prof_pic.jpeg
+  image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
 
@@ -27,6 +27,7 @@ latest_posts:
 I am a rising fifth year PhD student in physics working in [Susanne Yelin's](https://www.physics.harvard.edu/people/facpages/yelin) group at Harvard University.
 My work focuses on the intersection of condensed matter physics, quantum information, and atomic physics and how we can use emerging quantum simulators to better understand quantum many-body physics.
 I am particularly interested in quantum dynamics and how different states can be prepared, evolved, and characterized using both analog and digital dynamics.
+
 
 <!--
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
